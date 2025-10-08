@@ -1,0 +1,1169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\tests\\01_positivematerialcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|solutionrelative:tests\\01_positivematerialcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\tests\\02_negativematerialcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|solutionrelative:tests\\02_negativematerialcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\tests\\02_negativecostcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|solutionrelative:tests\\02_negativecostcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\tests\\01_positivecostcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|solutionrelative:tests\\01_positivecostcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE5DB33D-105B-40BF-8B7F-C017BC406AAB}|Tests\\Tests.csproj|solutionrelative:tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\services\\pricing\\costcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\services\\pricing\\costcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnerslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\services\\materials\\materialrequirementcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\services\\materials\\materialrequirementcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\rbac\\rbacservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\rbac\\rbacservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sokna\\AppData\\Local\\Temp\\.vsdbgsrc\\c88d3da0241236e28e91bf94e758b232aed3537e\\ApplicationConfiguration.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\materialcalcform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialcalcform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\materialsstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialsstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\7.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\materialcalcform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialcalcform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\styles\\uistyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\styles\\uistyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\servicecostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\servicecostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\materialsstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialsstockform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\servicecostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\servicecostform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\materialcalcform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialcalcform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\servicecostform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\servicecostform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\loginform.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\loginform.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\resources\\appicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\resources\\appicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\partnerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\forms\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\cleanplanet.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\cleanplanet.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\materialsstockform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\materialsstockform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\design\\designtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\design\\designtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\cleanplanet.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\cleanplanet.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\resources\\companylogo.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\resources\\companylogo.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\cleanplanet.app\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\logging\\dblogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\logging\\dblogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u0443\u0441\u043B\u0443\u0433\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u0443\u0441\u043B\u0443\u0433\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\cleanplanetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\cleanplanetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u0437\u0430\u043A\u0430\u0437.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u0437\u0430\u043A\u0430\u0437.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\logging\\ilogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\logging\\ilogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\logging\\filelogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\logging\\filelogwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\auth\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\auth\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.domain\\cleanplanet.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AB357356-23A2-4279-8A39-D8E2AC4D7B3C}|CleanPlanet.Domain\\CleanPlanet.Domain.csproj|solutionrelative:cleanplanet.domain\\cleanplanet.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043E\u043F\u043B\u0430\u0442\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043E\u043F\u043B\u0430\u0442\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u0441\u043E\u0441\u0442\u0430\u0432\u043F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u0441\u043E\u0441\u0442\u0430\u0432\u043F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043D\u043E\u0440\u043C\u0430\u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043D\u043E\u0440\u043C\u0430\u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u0441\u043E\u0441\u0442\u0430\u0432\u0437\u0430\u043A\u0430\u0437\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u0441\u043E\u0441\u0442\u0430\u0432\u0437\u0430\u043A\u0430\u0437\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\entities\\\u043F\u0430\u0440\u0442\u043D\u0435\u0440.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\entities\\\u043F\u0430\u0440\u0442\u043D\u0435\u0440.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.data\\cleanplanet.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9EFCC6AC-5C36-4CE7-8403-8AE11440CAA5}|CleanPlanet.Data\\CleanPlanet.Data.csproj|solutionrelative:cleanplanet.data\\cleanplanet.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\reportsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|d:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\cleanplanet\\cleanplanet.app\\forms\\partnerhistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42447CE-B380-4DA7-83A3-409C5C68529A}|CleanPlanet.App\\CleanPlanet.App.csproj|solutionrelative:cleanplanet.app\\forms\\partnerhistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "02_NegativeCostCalculatorTests.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\02_NegativeCostCalculatorTests.cs",
+              "RelativeDocumentMoniker": "Tests\\02_NegativeCostCalculatorTests.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\02_NegativeCostCalculatorTests.cs",
+              "RelativeToolTip": "Tests\\02_NegativeCostCalculatorTests.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:46:36.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "01_PositiveCostCalculatorTests.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\01_PositiveCostCalculatorTests.cs",
+              "RelativeDocumentMoniker": "Tests\\01_PositiveCostCalculatorTests.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\01_PositiveCostCalculatorTests.cs",
+              "RelativeToolTip": "Tests\\01_PositiveCostCalculatorTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA7wD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:43:15.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "01_PositiveMaterialCalculatorTests.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\01_PositiveMaterialCalculatorTests.cs",
+              "RelativeDocumentMoniker": "Tests\\01_PositiveMaterialCalculatorTests.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\01_PositiveMaterialCalculatorTests.cs",
+              "RelativeToolTip": "Tests\\01_PositiveMaterialCalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:46:21.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "02_NegativeMaterialCalculatorTests.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\02_NegativeMaterialCalculatorTests.cs",
+              "RelativeDocumentMoniker": "Tests\\02_NegativeMaterialCalculatorTests.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\02_NegativeMaterialCalculatorTests.cs",
+              "RelativeToolTip": "Tests\\02_NegativeMaterialCalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:47:00.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tests",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T08:44:25.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CostCalculator.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Services\\Pricing\\CostCalculator.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Services\\Pricing\\CostCalculator.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Services\\Pricing\\CostCalculator.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Services\\Pricing\\CostCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartnersListForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnersListForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnersListForm.Designer.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwv0QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MainForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwEQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RbacService.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\RBAC\\RbacService.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\RBAC\\RbacService.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\RBAC\\RbacService.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\RBAC\\RbacService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MaterialRequirementCalculator.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Services\\Materials\\MaterialRequirementCalculator.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Services\\Materials\\MaterialRequirementCalculator.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Services\\Materials\\MaterialRequirementCalculator.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Services\\Materials\\MaterialRequirementCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Auth\\AuthService.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Auth\\AuthService.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Auth\\AuthService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA5wCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationConfiguration.g.cs",
+              "DocumentMoniker": "C:\\Users\\sokna\\AppData\\Local\\Temp\\.vsdbgsrc\\c88d3da0241236e28e91bf94e758b232aed3537e\\ApplicationConfiguration.g.cs",
+              "ToolTip": "C:\\Users\\sokna\\AppData\\Local\\Temp\\.vsdbgsrc\\c88d3da0241236e28e91bf94e758b232aed3537e\\ApplicationConfiguration.g.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:22:57.469Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MaterialCalcForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\7.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-07T12:09:05.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MaterialsStockForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PartnerEditForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\appsettings.json",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\appsettings.json",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\appsettings.json",
+              "RelativeToolTip": "CleanPlanet.App\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T12:07:45.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MaterialCalcForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialCalcForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialCalcForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:42.788Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:42.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\LoginForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.956Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UiStyle.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Styles\\UiStyle.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Styles\\UiStyle.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Styles\\UiStyle.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Styles\\UiStyle.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ServiceCostForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MaterialsStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialsStockForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialsStockForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.959Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ServiceCostForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ServiceCostForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ServiceCostForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.959Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ReportsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAYwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Program.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Program.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Program.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MaterialCalcForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialCalcForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialCalcForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialCalcForm.Designer.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAYwHQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ServiceCostForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ServiceCostForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ServiceCostForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ServiceCostForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PartnerHistoryForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PartnersListForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ReportsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrdersForm.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppIcon.ico - Icon [255x256, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Resources\\AppIcon.ico",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Resources\\AppIcon.ico",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Resources\\AppIcon.ico - Icon [255x256, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "CleanPlanet.App\\Resources\\AppIcon.ico - Icon [255x256, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2025-10-07T12:07:44.985Z",
+              "EditorCaption": " - Icon [255x256, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.resx",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\LoginForm.resx",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\LoginForm.resx",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\LoginForm.resx",
+              "ViewState": "AgIAABMAAAAAAAAAAAApwBgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-07T12:07:44.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PartnerEditForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerEditForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerEditForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\OrdersForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\OrdersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerEditForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PartnersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnersListForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnersListForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerHistoryForm.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CleanPlanet.App.csproj",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\CleanPlanet.App.csproj",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\CleanPlanet.App.csproj",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\CleanPlanet.App.csproj",
+              "RelativeToolTip": "CleanPlanet.App\\CleanPlanet.App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MaterialsStockForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\MaterialsStockForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\MaterialsStockForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\MaterialsStockForm.Designer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvz8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DesignTime.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Design\\DesignTime.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Design\\DesignTime.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Design\\DesignTime.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Design\\DesignTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CleanPlanet.App",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\CleanPlanet.App.csproj",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\CleanPlanet.App.csproj",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\CleanPlanet.App.csproj",
+              "RelativeToolTip": "CleanPlanet.App\\CleanPlanet.App.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-07T10:10:02.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CompanyLogo.png",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Resources\\CompanyLogo.png",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Resources\\CompanyLogo.png",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Resources\\CompanyLogo.png",
+              "RelativeToolTip": "CleanPlanet.App\\Resources\\CompanyLogo.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-07T12:07:44.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Properties\\Resources.resx",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Properties\\Resources.resx",
+              "RelativeToolTip": "CleanPlanet.App\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-07T12:07:45.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DbLogWriter.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\DbLogWriter.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Logging\\DbLogWriter.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\DbLogWriter.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Logging\\DbLogWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u043A.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "\u0417\u0430\u043A\u0430\u0437.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0417\u0430\u043A\u0430\u0437.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u0417\u0430\u043A\u0430\u0437.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0417\u0430\u043A\u0430\u0437.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u0417\u0430\u043A\u0430\u0437.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ILogWriter.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\ILogWriter.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Logging\\ILogWriter.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\ILogWriter.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Logging\\ILogWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FileLogWriter.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\FileLogWriter.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Logging\\FileLogWriter.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Logging\\FileLogWriter.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Logging\\FileLogWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CleanPlanetDbContext.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\CleanPlanetDbContext.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\CleanPlanetDbContext.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\CleanPlanetDbContext.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\CleanPlanetDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "\u0423\u0441\u043B\u0443\u0433\u0430.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0423\u0441\u043B\u0443\u0433\u0430.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u0423\u0441\u043B\u0443\u0433\u0430.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0423\u0441\u043B\u0443\u0433\u0430.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u0423\u0441\u043B\u0443\u0433\u0430.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Auth\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\Auth\\PasswordHasher.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\Auth\\PasswordHasher.cs",
+              "RelativeToolTip": "CleanPlanet.Domain\\Auth\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CleanPlanet.Domain.csproj",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\CleanPlanet.Domain.csproj",
+              "RelativeDocumentMoniker": "CleanPlanet.Domain\\CleanPlanet.Domain.csproj",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Domain\\CleanPlanet.Domain.csproj",
+              "RelativeToolTip": "CleanPlanet.Domain\\CleanPlanet.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T12:07:45.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "\u041E\u043F\u043B\u0430\u0442\u0430.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041E\u043F\u043B\u0430\u0442\u0430.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041E\u043F\u043B\u0430\u0442\u0430.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041E\u043F\u043B\u0430\u0442\u0430.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041E\u043F\u043B\u0430\u0442\u0430.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "\u0421\u043E\u0441\u0442\u0430\u0432\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0430.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "\u041F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041F\u043E\u0441\u0442\u0430\u0432\u0449\u0438\u043A.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "\u041D\u043E\u0440\u043C\u0430\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041D\u043E\u0440\u043C\u0430\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041D\u043E\u0440\u043C\u0430\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041D\u043E\u0440\u043C\u0430\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041D\u043E\u0440\u043C\u0430\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B\u043E\u0432.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "\u0421\u043E\u0441\u0442\u0430\u0432\u0417\u0430\u043A\u0430\u0437\u0430.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u0417\u0430\u043A\u0430\u0437\u0430.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u0417\u0430\u043A\u0430\u0437\u0430.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u0417\u0430\u043A\u0430\u0437\u0430.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u0421\u043E\u0441\u0442\u0430\u0432\u0417\u0430\u043A\u0430\u0437\u0430.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "\u041F\u0430\u0440\u0442\u043D\u0435\u0440.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\Entities\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\Entities\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440.cs",
+              "RelativeToolTip": "CleanPlanet.Data\\Entities\\\u041F\u0430\u0440\u0442\u043D\u0435\u0440.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CleanPlanet.Data.csproj",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\CleanPlanet.Data.csproj",
+              "RelativeDocumentMoniker": "CleanPlanet.Data\\CleanPlanet.Data.csproj",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.Data\\CleanPlanet.Data.csproj",
+              "RelativeToolTip": "CleanPlanet.Data\\CleanPlanet.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T12:07:45.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ReportsForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\ReportsForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\ReportsForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\ReportsForm.Designer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvy8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "PartnerHistoryForm.Designer.cs",
+              "DocumentMoniker": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPlanet.App\\Forms\\PartnerHistoryForm.Designer.cs",
+              "ToolTip": "D:\\all\\4 \u043A\u0443\u0440\u0441\\\u0443\u043F\\4 \u043B\u0430\u0431\u0430\\CleanPlanet\\CleanPlanet.App\\Forms\\PartnerHistoryForm.Designer.cs",
+              "RelativeToolTip": "CleanPlanet.App\\Forms\\PartnerHistoryForm.Designer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAADwv04AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:07:45.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
